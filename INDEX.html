@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <a href="#home" class="logo-link" aria-label="SamVisuals home">
+                <img src="images/MY_LOGO.png" alt="SamVisuals logo" class="logo-image" />
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div>
+                <h1>Hi, I’m SamVisuals — crafting high-impact cultural branding and lifestyle experiences.</h1>
+                <p>I create bold visuals, branding, and digital designs that bring ideas to life with style, culture, and impact.</p>
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+            <div class="profile-card">
+                <div class="avatar-wrap" id="avatarWrap">
+                    <img id="avatarPreview" src="images/Untitled-1.png" alt="SamVisuals hero image" />
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="grid">
+                <div class="card">
+                    <p>I’m a graphic designer focused on visual storytelling, cultural branding, and lifestyle-focused design. I create work that feels bold, meaningful, and visually striking while staying true to each brand’s identity.</p>
+                </div>
+                <div class="card">
+                    <p>I turn ideas into polished visuals through thoughtful layouts, strong branding, and creative concepts that connect with people and leave a lasting impression.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services">
+            <h2 class="section-title">Services</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Graphic Design</h3>
+                    <ul class="services-list">
+                        <li>Brand identity</li>
+                        <li>Social media graphics</li>
+                        <li>Creative visual concepts</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Digital Branding</h3>
+                    <ul class="services-list">
+                        <li>Logo and brand systems</li>
+                        <li>Marketing visuals</li>
+                        <li>Consistent digital presence</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2 class="section-title">Portfolio</h2>
+            <div class="portfolio-form">
+                <input type="text" id="projectTitle" placeholder="Project title" />
+                <input type="text" id="projectDesc" placeholder="Project description" />
+                <button class="btn" id="addProjectBtn">Add Project</button>
+            </div>
+            <div class="portfolio-list" id="portfolioList">
+                <div class="portfolio-item empty-state" id="emptyState">
+                    <h3>No projects yet</h3>
+                    <p>Add your first graphic design project to showcase your work here.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact</h2>
+            <div class="grid">
+                <div class="card">
+                    <form class="contact-form" action="https://formsubmit.co/ajax/samtech2005a@gmail.com" method="POST">
+                        <input type="text" name="name" placeholder="Your Name" required />
+                        <input type="email" name="email" placeholder="Your Email" required />
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                        <input type="hidden" name="_subject" value="New message from SamVisuals portfolio" />
+                        <input type="hidden" name="_captcha" value="false" />
+                        <button class="btn" type="submit">Send Message</button>
+                    </form>
+                    <p class="form-status" id="formStatus"></p>
+                </div>
+                <div class="card">
+                    <h3>Let’s work together</h3>
+                    <ul class="contact-list">
+                        <li>Email: samtech2005a@gmail.com</li>
+                        <li>Phone: 0271888781</li>
+                        <li>Location: Weija-Accra, Ghana</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 SamVisuals. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
